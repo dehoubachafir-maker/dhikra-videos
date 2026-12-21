@@ -6,7 +6,19 @@
    "n": 1,
    "categorie": "P",
    "sujet": "Shu'ayb (paix sur lui) et la mesure de Madyan — Ash-Shu'arâ' 26:181-182 (carte + al-Afasy), Hûd 11:84, 11:86, 26:189, Ibn Kathîr, as-Sa'dî",
-   "statut": "en cours"
+   "statut": "programmée 2026-12-21 12:00 (Paris) id Metricool 477936852 (YouTube + TikTok PENDING)",
+   "accroche": "Un peu moins dans la balance… qui le verra ?",
+   "fichier": "Dhikra_2026-12-21_1_prophete_shuayb.mp4",
+   "duree": 62.0,
+   "lien": "https://raw.githubusercontent.com/dehoubachafir-maker/dhikra-videos/img-2026-12-21/Dhikra_2026-12-21_1_prophete_shuayb.mp4",
+   "recitations": [
+    "026181 (7,39 s)",
+    "026182 (6,16 s)"
+   ],
+   "textes": "carte 26:181-182 (arabe quransimple + Hamidullah) ; citations 11:86 (extrait), 26:189 (2 écrans) ; Ibn Kathîr 26:181 ; at-Tabarî cité par Ibn Kathîr 11:86 ; as-Sa'dî 26:181",
+   "sources_V1V2": "quran.com/fr (Hamidullah) + quran-api ; alquran.cloud ; surahquran.com (Ibn Kathîr, as-Sa'dî) ; quran.ksu.edu.sa (V3)",
+   "V3": "NON CONFORME au 1er passage (s5 : 13 mots, 3 lignes, « prendre » omis) → corrigé « Le gain après la juste mesure vaut mieux que prendre aux gens. » ; s2 libellé « d'après Hûd 11:84 » ; référence en Courier (1 lisible). Re-rendu, vérifié.",
+   "legende": "texte vide refusé (« TikTok title is required ») → référence seule « Ash-Shu'arâ' 26:181-182 »"
   },
   {
    "n": 2,
